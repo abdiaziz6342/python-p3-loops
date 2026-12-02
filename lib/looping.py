@@ -8,8 +8,7 @@ def happy_new_year():
         continue
     print("Happy New Year!")
 
- 
-    pass
+happy_new_year()
 
 def square_integers(int_list):
     # code goes here!
@@ -17,6 +16,7 @@ def square_integers(int_list):
     for num in int_list:
         squared_list.append(num ** 2)
     return squared_list
+
 
 def fizzbuzz():
     for num in range(1, 101):
@@ -28,5 +28,6 @@ def fizzbuzz():
             print("Buzz")
         else:
             print(num)
+fizzbuzz()            
     # code goes here!
-    pass
+    
